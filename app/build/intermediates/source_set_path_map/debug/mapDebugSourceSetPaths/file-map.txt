@@ -1,0 +1,40 @@
+com.example.dailynotesapp-lifecycle-viewmodel-release-0 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\012fe1f4fe06de8c8b4120bfec080aa6\transformed\lifecycle-viewmodel-release\res
+com.example.dailynotesapp-lifecycle-viewmodel-savedstate-2.8.2-1 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\080e5f87823ddc0914bb8d0a0f11b2c9\transformed\lifecycle-viewmodel-savedstate-2.8.2\res
+com.example.dailynotesapp-cardview-1.0.0-2 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\085048671281a81ed57e6e0e40471e07\transformed\cardview-1.0.0\res
+com.example.dailynotesapp-viewpager2-1.1.0-beta02-3 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\245921a0dbedcfa3129bb8796fed58a2\transformed\viewpager2-1.1.0-beta02\res
+com.example.dailynotesapp-emoji2-1.3.0-4 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\28292b1b3ca9bc915520c5b9cd9e7098\transformed\emoji2-1.3.0\res
+com.example.dailynotesapp-core-1.13.0-5 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\3f6aa31f8947299a6feb8f399877b43b\transformed\core-1.13.0\res
+com.example.dailynotesapp-room-runtime-2.6.1-6 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\41486954cf1813156df46b9168c01ffa\transformed\room-runtime-2.6.1\res
+com.example.dailynotesapp-savedstate-1.2.1-7 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\5a1de9d04cd69241f7da1c2489e62e29\transformed\savedstate-1.2.1\res
+com.example.dailynotesapp-recyclerview-1.3.2-8 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\5d87a591ffb725fd8b90375046419e40\transformed\recyclerview-1.3.2\res
+com.example.dailynotesapp-appcompat-1.7.0-9 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\68bca1fcf1d4a3d148fe0c705ad3e27b\transformed\appcompat-1.7.0\res
+com.example.dailynotesapp-appcompat-resources-1.7.0-10 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\73cc92d48a061697c66af49665688809\transformed\appcompat-resources-1.7.0\res
+com.example.dailynotesapp-fragment-1.5.4-11 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\7d531e605620e6f4ffb5e73b0720c90d\transformed\fragment-1.5.4\res
+com.example.dailynotesapp-emoji2-views-helper-1.3.0-12 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\7ff23fa904fb5cedbb0812942d246200\transformed\emoji2-views-helper-1.3.0\res
+com.example.dailynotesapp-core-runtime-2.2.0-13 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\86b18061961c232579836ed57968be24\transformed\core-runtime-2.2.0\res
+com.example.dailynotesapp-core-ktx-1.13.0-14 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\899f9c572223ab86d73adf56be3ce6ad\transformed\core-ktx-1.13.0\res
+com.example.dailynotesapp-annotation-experimental-1.4.0-15 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\91473221ca1160caffb5803875b5f9f1\transformed\annotation-experimental-1.4.0\res
+com.example.dailynotesapp-profileinstaller-1.3.1-16 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\a478a502d0471b30ce513fced74583f5\transformed\profileinstaller-1.3.1\res
+com.example.dailynotesapp-sqlite-2.4.0-17 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\af90cfbec8f6cdca8f13733e52f360ba\transformed\sqlite-2.4.0\res
+com.example.dailynotesapp-customview-poolingcontainer-1.0.0-18 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\b366e81044ee45858710093a76edee50\transformed\customview-poolingcontainer-1.0.0\res
+com.example.dailynotesapp-drawerlayout-1.1.1-19 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\bf585cf072820b1edd470a6069f12b09\transformed\drawerlayout-1.1.1\res
+com.example.dailynotesapp-coordinatorlayout-1.1.0-20 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\c276f5b414aba4257b21a176fca09498\transformed\coordinatorlayout-1.1.0\res
+com.example.dailynotesapp-lifecycle-livedata-2.8.2-21 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\ca176c91695b3e2b5598862b4d334f57\transformed\lifecycle-livedata-2.8.2\res
+com.example.dailynotesapp-activity-1.8.0-22 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\cc35b76272f5a643a6b0a881bd083900\transformed\activity-1.8.0\res
+com.example.dailynotesapp-sqlite-framework-2.4.0-23 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\ce46d96f9b46bcdea9b1fa76ba97207e\transformed\sqlite-framework-2.4.0\res
+com.example.dailynotesapp-lifecycle-process-2.8.2-24 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\ce65520903ddebd24f67c16b68eda938\transformed\lifecycle-process-2.8.2\res
+com.example.dailynotesapp-lifecycle-livedata-core-ktx-2.8.2-25 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\cf80820ab3293426329e847bd2f818c1\transformed\lifecycle-livedata-core-ktx-2.8.2\res
+com.example.dailynotesapp-lifecycle-runtime-release-26 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\d880cdccab65186201c53237b2a6ceb3\transformed\lifecycle-runtime-release\res
+com.example.dailynotesapp-constraintlayout-2.1.4-27 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\d9ae78a711cea88739c64f58566f3c33\transformed\constraintlayout-2.1.4\res
+com.example.dailynotesapp-material-1.12.0-28 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\e2e7d2891fb07cdbd9e9af05697ff949\transformed\material-1.12.0\res
+com.example.dailynotesapp-lifecycle-livedata-core-2.8.2-29 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\ea4644ea567fd37581ab111973c8aad5\transformed\lifecycle-livedata-core-2.8.2\res
+com.example.dailynotesapp-startup-runtime-1.1.1-30 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\f41fe95e82150d4e0bd48716b5c88185\transformed\startup-runtime-1.1.1\res
+com.example.dailynotesapp-transition-1.5.0-31 C:\Users\nkrishnak\.gradle\caches\9.0.0\transforms\fb71bece8684dcc634c02bf44a8e79f8\transformed\transition-1.5.0\res
+com.example.dailynotesapp-pngs-32 C:\Users\nkrishnak\OneDrive - HARMAN\Desktop\DailyNotesApp\app\build\generated\res\pngs\debug
+com.example.dailynotesapp-resValues-33 C:\Users\nkrishnak\OneDrive - HARMAN\Desktop\DailyNotesApp\app\build\generated\res\resValues\debug
+com.example.dailynotesapp-updated_navigation_xml-34 C:\Users\nkrishnak\OneDrive - HARMAN\Desktop\DailyNotesApp\app\build\generated\updated_navigation_xml\debug
+com.example.dailynotesapp-packageDebugResources-35 C:\Users\nkrishnak\OneDrive - HARMAN\Desktop\DailyNotesApp\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.dailynotesapp-packageDebugResources-36 C:\Users\nkrishnak\OneDrive - HARMAN\Desktop\DailyNotesApp\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.dailynotesapp-debug-37 C:\Users\nkrishnak\OneDrive - HARMAN\Desktop\DailyNotesApp\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.dailynotesapp-debug-38 C:\Users\nkrishnak\OneDrive - HARMAN\Desktop\DailyNotesApp\app\src\debug\res
+com.example.dailynotesapp-main-39 C:\Users\nkrishnak\OneDrive - HARMAN\Desktop\DailyNotesApp\app\src\main\res

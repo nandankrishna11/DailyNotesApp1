@@ -1,0 +1,8 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_warm">#FF5722</color>
+    <color name="secondary_warm">#FFC107</color>
+    <color name="tertiary_warm">#795548</color>
+    <color name="background_warm">#FFF3E0</color>
+</resources>

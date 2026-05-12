@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "C:\\Users\\nkrishnak\\.gradle\\daemon\\9.0.0\\com.example.dailynotesapp-debug-36:\\layout_item_note.xml.flat",
+        "source": "C:\\Users\\nkrishnak\\.gradle\\daemon\\9.0.0\\com.example.dailynotesapp-main-38:\\layout\\item_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\nkrishnak\\.gradle\\daemon\\9.0.0\\com.example.dailynotesapp-debug-36:\\layout_activity_notes.xml.flat",
+        "source": "C:\\Users\\nkrishnak\\.gradle\\daemon\\9.0.0\\com.example.dailynotesapp-main-38:\\layout\\activity_notes.xml"
+    },
+    {
+        "merged": "C:\\Users\\nkrishnak\\.gradle\\daemon\\9.0.0\\com.example.dailynotesapp-debug-36:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\nkrishnak\\.gradle\\daemon\\9.0.0\\com.example.dailynotesapp-main-38:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\nkrishnak\\.gradle\\daemon\\9.0.0\\com.example.dailynotesapp-debug-36:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\nkrishnak\\.gradle\\daemon\\9.0.0\\com.example.dailynotesapp-main-38:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "com.example.dailynotesapp-debug-36:/drawable_ic_search.xml.flat",
+        "source": "com.example.dailynotesapp-main-38:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\nkrishnak\\.gradle\\daemon\\9.0.0\\com.example.dailynotesapp-debug-36:\\menu_notes_menu.xml.flat",
+        "source": "C:\\Users\\nkrishnak\\.gradle\\daemon\\9.0.0\\com.example.dailynotesapp-main-38:\\menu\\notes_menu.xml"
+    },
+    {
+        "merged": "com.example.dailynotesapp-debug-36:/layout_activity_notes.xml.flat",
+        "source": "com.example.dailynotesapp-main-38:/layout/activity_notes.xml"
+    },
+    {
+        "merged": "C:\\Users\\nkrishnak\\.gradle\\daemon\\9.0.0\\com.example.dailynotesapp-debug-36:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\nkrishnak\\.gradle\\daemon\\9.0.0\\com.example.dailynotesapp-main-38:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "com.example.dailynotesapp-debug-36:/menu_notes_menu.xml.flat",
+        "source": "com.example.dailynotesapp-main-38:/menu/notes_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\nkrishnak\\.gradle\\daemon\\9.0.0\\com.example.dailynotesapp-debug-36:\\layout_dialog_add_note.xml.flat",
+        "source": "C:\\Users\\nkrishnak\\.gradle\\daemon\\9.0.0\\com.example.dailynotesapp-main-38:\\layout\\dialog_add_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\nkrishnak\\.gradle\\daemon\\9.0.0\\com.example.dailynotesapp-debug-36:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\nkrishnak\\.gradle\\daemon\\9.0.0\\com.example.dailynotesapp-main-38:\\layout\\activity_login.xml"
+    }
+]
